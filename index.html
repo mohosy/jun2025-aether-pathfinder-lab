@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aether Pathfinder Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <h1>Aether Pathfinder Lab</h1>
+      <p>Paint barriers, place start and goal, then watch A* navigate in real time.</p>
+    </header>
+
+    <section class="controls">
+      <button id="paintMode" class="active">Paint Walls</button>
+      <button id="setStartMode">Set Start</button>
+      <button id="setGoalMode">Set Goal</button>
+      <button id="runBtn">Run A*</button>
+      <button id="randomBtn">Random Maze</button>
+      <button id="clearBtn">Clear Walls</button>
+      <label>
+        Speed
+        <input id="speedRange" type="range" min="1" max="60" value="25" />
+      </label>
+      <span id="status">Ready</span>
+    </section>
+
+    <section class="board-wrap">
+      <canvas id="gridCanvas" width="1000" height="560"></canvas>
+    </section>
+
+    <footer>
+      <small>Tip: Hold Shift while dragging to erase walls.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
